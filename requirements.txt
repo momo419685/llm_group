@@ -1,0 +1,19 @@
+# LangChain and LangGraph
+langchain>=0.1.0
+langchain-core>=0.1.0
+langchain-google-genai>=1.0.0
+langchain-openai>=0.1.0
+langchain-anthropic>=0.1.0
+langgraph>=0.0.20
+
+# Note: DeepSeek uses OpenAI-compatible API, so langchain-openai is sufficient
+
+# Data handling
+requests>=2.31.0
+pandas>=2.0.0
+
+# Pydantic for structured outputs
+pydantic>=2.0.0
+
+# Environment variables
+python-dotenv>=1.0.0

@@ -1,0 +1,42 @@
+[
+  {
+    "ticker": "AAPL",
+    "results": [
+      {
+        "date": "2024-01-01",
+        "ticker": "AAPL",
+        "decision": "neutral",
+        "confidence": 0.2,
+        "rationale": "Investment decision for AAPL could not be fully formulated due to parsing error. Review individual analysis components before making decisions."
+      },
+      {
+        "date": "2024-01-31",
+        "ticker": "AAPL",
+        "decision": "neutral",
+        "confidence": 0.2,
+        "rationale": "Investment decision for AAPL could not be fully formulated due to parsing error. Review individual analysis components before making decisions."
+      },
+      {
+        "date": "2024-03-01",
+        "ticker": "AAPL",
+        "decision": "neutral",
+        "confidence": 0.2,
+        "rationale": "Investment decision for AAPL could not be fully formulated due to parsing error. Review individual analysis components before making decisions."
+      },
+      {
+        "date": "2024-04-30",
+        "ticker": "AAPL",
+        "decision": "neutral",
+        "confidence": 0.2,
+        "rationale": "Investment decision for AAPL could not be fully formulated due to parsing error. Review individual analysis components before making decisions."
+      },
+      {
+        "date": "2024-05-30",
+        "ticker": "AAPL",
+        "decision": "neutral",
+        "confidence": 0.2,
+        "rationale": "Investment decision for AAPL could not be fully formulated due to parsing error. Review individual analysis components before making decisions."
+      }
+    ]
+  }
+]
