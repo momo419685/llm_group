@@ -6,8 +6,13 @@ from datetime import datetime
 from io import StringIO
 from langchain_core.tools import tool
 
+# Load environment variables from config
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).parent.parent))
+from config import ALPHA_VANTAGE_API_KEY
+
 # Alpha Vantage API configuration
-ALPHA_VANTAGE_API_KEY = os.getenv("ALPHA_VANTAGE_API_KEY")
 ALPHA_VANTAGE_BASE_URL = "https://www.alphavantage.co/query"
 
 # Custom exception for rate limiting
@@ -19,7 +24,7 @@ def get_api_key():
     """Get Alpha Vantage API key from environment variables"""
     api_key = ALPHA_VANTAGE_API_KEY
     if not api_key:
-        raise ValueError("ALPHA_VANTAGE_API_KEY environment variable not set")
+        raise ValueError("ALPHA_VANTAGE_API_KEY environment variable not set. Please add it to your .env file.")
     return api_key
 
 def format_datetime_for_api(dt):

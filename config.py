@@ -9,8 +9,9 @@ load_dotenv(dotenv_path=env_path)
 # API Keys
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 ANTHROPIC_API_KEY = os.getenv("ANTHROPIC_API_KEY")
-ALPHA_VANTAGE_API_KEY = os.getenv("ALPHA_VANTAGE_API_KEY")  # Legacy, keeping for reference
-FMP_API_KEY = os.getenv("FMP_API_KEY")  # Financial Modeling Prep
+ALPHA_VANTAGE_API_KEY = os.getenv("ALPHA_VANTAGE_API_KEY")  # For news data (FREE, 25 calls/day)
+NEWSAPI_API_KEY = os.getenv("NEWSAPI_API_KEY")  # For news data (FREE, 100 calls/day)
+FMP_API_KEY = os.getenv("FMP_API_KEY")  # Financial Modeling Prep (for price & fundamentals)
 GOOGLE_GENAI_API_KEY = os.getenv("GOOGLE_GENAI_API_KEY")
 
 # LLM Settings
@@ -35,6 +36,9 @@ AV_TIMEOUT = 30  # seconds
 # Output Settings
 VERBOSE = True
 OUTPUT_LANGUAGE = os.getenv("OUTPUT_LANGUAGE", "english")  # Options: "english", "chinese"
+
+# News Provider Settings
+NEWS_PROVIDER = os.getenv("NEWS_PROVIDER", "newsapi")  # Options: "newsapi", "alphavantage"
 
 # Agent-specific model configuration
 # Each agent can use different models for optimization

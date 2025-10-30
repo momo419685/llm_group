@@ -5,6 +5,7 @@ langchain-google-genai>=1.0.0
 langchain-openai>=0.1.0
 langchain-anthropic>=0.1.0
 langgraph>=0.0.20
+langsmith>=0.1.0
 
 # Note: DeepSeek uses OpenAI-compatible API, so langchain-openai is sufficient
 
@@ -17,3 +18,8 @@ pydantic>=2.0.0
 
 # Environment variables
 python-dotenv>=1.0.0
+
+# Web UI
+fastapi>=0.104.0
+uvicorn>=0.24.0
+websockets>=12.0

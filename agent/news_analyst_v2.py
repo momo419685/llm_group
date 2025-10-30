@@ -61,13 +61,27 @@ def create_news_analyst(llm):
         ticker = state.get("ticker", "")
         date = state.get("date", "") # Used for context, though news is typically "latest"
 
-        # Import tools (assuming alphavantage tools)
-        # NOTE: Make sure these tools are correctly defined in your tools file.
-        from tools.news_tools_alphavantage import (
-            get_company_news,
-            get_industry_news,
-            get_macro_news
-        )
+        # Import config to check which news provider to use
+        import sys
+        from pathlib import Path
+        sys.path.insert(0, str(Path(__file__).parent.parent))
+        from config import NEWS_PROVIDER
+        
+        # Select news tools based on provider
+        if NEWS_PROVIDER == "newsapi":
+            # NewsAPI.org (FREE, 100 calls/day)
+            from tools.news_tools_newsapi import (
+                get_company_news,
+                get_industry_news,
+                get_macro_news
+            )
+        else:
+            # Alpha Vantage (FREE, 25 calls/day) - default fallback
+            from tools.news_tools_alphavantage import (
+                get_company_news,
+                get_industry_news,
+                get_macro_news
+            )
 
         # Step 1: Fetch all news data directly (no LLM tool calling)
         news_collected = {} # <-- Renamed from data_collected

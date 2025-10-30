@@ -1,0 +1,90 @@
+{
+  "NVDA_2025-10-29": {
+    "ticker": "NVDA",
+    "date": "2025-10-29",
+    "cached_at": "2025-10-29T14:01:08.185520",
+    "decision": "mixed",
+    "confidence": 0.75,
+    "file": "NVDA_2025-10-29.json"
+  },
+  "NVDA_2025-08-29": {
+    "ticker": "NVDA",
+    "date": "2025-08-29",
+    "cached_at": "2025-10-29T15:44:36.831262",
+    "decision": "mixed",
+    "confidence": 0.78,
+    "file": "NVDA_2025-08-29.json"
+  },
+  "NVDA_2025-07-29": {
+    "ticker": "NVDA",
+    "date": "2025-07-29",
+    "cached_at": "2025-10-29T16:02:59.561101",
+    "decision": "mixed",
+    "confidence": 0.72,
+    "file": "NVDA_2025-07-29.json"
+  },
+  "NVDA_2025-09-29": {
+    "ticker": "NVDA",
+    "date": "2025-09-29",
+    "cached_at": "2025-10-29T16:55:51.151342",
+    "decision": "mixed",
+    "confidence": 0.79,
+    "file": "NVDA_2025-09-29.json"
+  },
+  "NVDA_2025-06-29": {
+    "ticker": "NVDA",
+    "date": "2025-06-29",
+    "cached_at": "2025-10-29T17:16:12.004866",
+    "decision": "bullish",
+    "confidence": 0.8,
+    "file": "NVDA_2025-06-29.json"
+  },
+  "NVDA_2025-05-29": {
+    "ticker": "NVDA",
+    "date": "2025-05-29",
+    "cached_at": "2025-10-29T19:41:35.690592",
+    "decision": "mixed",
+    "confidence": 0.79,
+    "file": "NVDA_2025-05-29.json"
+  },
+  "NVDA_2025-01-29": {
+    "ticker": "NVDA",
+    "date": "2025-01-29",
+    "cached_at": "2025-10-29T21:01:59.072040",
+    "decision": "mixed",
+    "confidence": 0.79,
+    "file": "NVDA_2025-01-29.json"
+  },
+  "NVDA_2025-02-28": {
+    "ticker": "NVDA",
+    "date": "2025-02-28",
+    "cached_at": "2025-10-29T21:07:17.735237",
+    "decision": "mixed",
+    "confidence": 0.8,
+    "file": "NVDA_2025-02-28.json"
+  },
+  "NVDA_2025-03-29": {
+    "ticker": "NVDA",
+    "date": "2025-03-29",
+    "cached_at": "2025-10-29T21:12:13.991071",
+    "decision": "bullish",
+    "confidence": 0.8,
+    "file": "NVDA_2025-03-29.json"
+  },
+  "META_2025-10-30": {
+    "ticker": "META",
+    "date": "2025-10-30",
+    "cached_at": "2025-10-30T11:59:28.688226",
+    "decision": "mixed",
+    "confidence": 0.75,
+    "file": "META_2025-10-30.json"
+  },
+  "NVDA_2025-10-30": {
+    "ticker": "NVDA",
+    "date": "2025-10-30",
+    "cached_at": "2025-10-30T11:50:03.100778",
+    "decision": "mixed",
+    "confidence": 0.85,
+    "file": "NVDA_2025-10-30.json"
+  }
+}
